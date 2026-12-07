@@ -1,0 +1,105 @@
+colnames(wio_mpas_mfa),index,cat_col,driver_type
+AGE,1,age_area,indirect
+AREAKM_ACT,1,age_area,indirect
+STAGE,2,stage_level,indirect
+LEVEL,2,stage_level,indirect
+coral_reef_mean,3,ecology,direct
+seagrass_bed_mean,3,ecology,direct
+mangrove_mean,3,ecology,direct
+coral_reef_fish_mean,3,ecology,direct
+mean_ConnAct,3,ecology,direct
+mean_ConnInAct,3,ecology,direct
+mean_ConnOtAct,3,ecology,direct
+sharks_mean,3,ecology,direct
+chl_mean,3,ecology,direct
+no3_mean,3,ecology,direct
+o2_mean,3,ecology,direct
+phyc_mean,3,ecology,direct
+so_mean,3,ecology,direct
+thetao_mean,3,ecology,direct
+rdi_mean,4,contextual_enabling_conditions,direct
+pop_dens_mean,4,contextual_enabling_conditions,direct
+mean_TT_pop,4,contextual_enabling_conditions,direct
+mean_TT_market,4,contextual_enabling_conditions,direct
+gravity_mean,4,contextual_enabling_conditions,direct
+artisanal_fishing_mean,5,threats,direct
+coastal_tourism_mean,5,threats,direct
+demersal_gillnet_mean,5,threats,direct
+demersal_trawl_mean,5,threats,direct
+dredging_mean,5,threats,direct
+dumping_mean,5,threats,direct
+floating_longline_mean,5,threats,direct
+industrial_pollution_mean,5,threats,direct
+nutrient_input_mean,5,threats,direct
+ocean_acidification_mean,5,threats,direct
+oil_gas_industry_mean,5,threats,direct
+pelagic_seine_mean,5,threats,direct
+piers_and_docks_mean,5,threats,direct
+plastic_litter_mean,5,threats,direct
+ports_mean,5,threats,direct
+sea_level_rise_mean,5,threats,direct
+temperature_rise_mean,5,threats,direct
+weighted_longline_mean,5,threats,direct
+rules_rights_boundaries_Legal,6,internal_enabling_conditions,indirect
+rules_rights_boundaries_PA_Regulations,6,internal_enabling_conditions,indirect
+rules_rights_boundaries_Boundaries,6,internal_enabling_conditions,indirect
+rules_rights_boundaries_Zonation,6,internal_enabling_conditions,indirect
+rules_rights_boundaries_Mgt_plan,6,internal_enabling_conditions,indirect
+adm_struc_proc_Mgt_plan_imp,6,internal_enabling_conditions,indirect
+staffing_funding_Budget,6,internal_enabling_conditions,indirect
+adpt_mgt_OPLAN,6,internal_enabling_conditions,indirect
+adm_struc_proc_Admin_support,6,internal_enabling_conditions,indirect
+staffing_funding_Staff_cap,6,internal_enabling_conditions,indirect
+staffing_funding_Staff_dev,6,internal_enabling_conditions,indirect
+adm_struc_proc_Infra,6,internal_enabling_conditions,indirect
+adm_struc_proc_Infra_maint,6,internal_enabling_conditions,indirect
+adm_struc_proc_Equip,6,internal_enabling_conditions,indirect
+adm_struc_proc_Equip_maint,6,internal_enabling_conditions,indirect
+adpt_mgt_Biodive_invent,6,internal_enabling_conditions,indirect
+monit_eva_sharing_Research,6,internal_enabling_conditions,indirect
+Compl_enfor_Protect_system,6,internal_enabling_conditions,indirect
+Stakeholder_engage_Pub_awareness,6,internal_enabling_conditions,indirect
+wellbeing_Communities,6,internal_enabling_conditions,indirect
+Climate_change,3,ecology,direct
+Mining,3,ecology,direct
+Poaching,3,ecology,direct
+Water_extraction,3,ecology,direct
+Natural_disasters,3,ecology,direct
+MPA_frag,3,ecology,direct
+Socioecon,3,ecology,direct
+Human_pressure,3,ecology,direct
+Boundary_integrity,3,ecology,direct
+Invasives,3,ecology,direct
+Legal_status,3,ecology,direct
+Pollution,3,ecology,direct
+Tourism,3,ecology,direct
+Life expectancy at birth,4,contextual_enabling_conditions,indirect
+Expected years of schooling,4,contextual_enabling_conditions,indirect
+Mean years of schooling,4,contextual_enabling_conditions,indirect
+Gross national income (GNI) per capita,4,contextual_enabling_conditions,indirect
+GNI per capita rank minus HDI rank,4,contextual_enabling_conditions,indirect
+HDI rank_2022,4,contextual_enabling_conditions,indirect
+HDI,4,contextual_enabling_conditions,indirect
+Inequality-adjusted HDI (IHDI),4,contextual_enabling_conditions,indirect
+IHDI_overall loss,4,contextual_enabling_conditions,indirect
+IHDI_HDI rank difference,4,contextual_enabling_conditions,indirect
+Coefficient of human inequality,4,contextual_enabling_conditions,indirect
+Inequality in life expectancy,4,contextual_enabling_conditions,indirect
+Inequality-adjusted life expectancy index,4,contextual_enabling_conditions,indirect
+Inequality in education,4,contextual_enabling_conditions,indirect
+Inequality-adjusted education index,4,contextual_enabling_conditions,indirect
+Inequality in income,4,contextual_enabling_conditions,indirect
+Inequality-adjusted income index,4,contextual_enabling_conditions,indirect
+Incomes_Poorest 40 percent,4,contextual_enabling_conditions,indirect
+Incomes_Richest 10 percent,4,contextual_enabling_conditions,indirect
+Incomes_Richest 1 percent,4,contextual_enabling_conditions,indirect
+Gini coefficient,4,contextual_enabling_conditions,indirect
+Governance_est_va,4,contextual_enabling_conditions,indirect
+Governance_est_pv,4,contextual_enabling_conditions,indirect
+Governance_est_ge,4,contextual_enabling_conditions,indirect
+Governance_est_rq,4,contextual_enabling_conditions,indirect
+Governance_est_rl,4,contextual_enabling_conditions,indirect
+Governance_est_cc,4,contextual_enabling_conditions,indirect
+Fisheries dependency: economy,4,contextual_enabling_conditions,indirect
+Fisheries dependency: employment,4,contextual_enabling_conditions,indirect
+seafoood_consuption_kg_capital_yr,4,contextual_enabling_conditions,indirect

@@ -32,6 +32,29 @@ names <- c("age_area",
            "internal_enabling_conditions"
            )
 
+index_df<-as.data.frame(index)
+
+wio_mpas_mfa_var_df<-as.data.frame(colnames(wio_mpas_mfa))
+
+wio_mpas_mfa_var_index_df<- cbind(wio_mpas_mfa_var_df,index_df)
+
+wio_mpas_mfa_var_index_df$index <- as.factor (wio_mpas_mfa_var_index_df$index)
+
+wio_mpas_mfa_var_index_df <- wio_mpas_mfa_var_index_df %>%
+  mutate(cat_col = factor(index, 
+                          levels = c(1, 2, 3,4,5,6), 
+                          labels = c(
+                            "age_area", 
+                            "stage_level", 
+                            "ecology", 
+                            "contextual_enabling_conditions",
+                            "threats",
+                            "internal_enabling_conditions"
+                          )
+                        )
+                      )
+write_csv(wio_mpas_mfa_var_index_df, "wio_mpas_var_index_df.csv")
+
 # run MFAmix
 mfamix<- MFAmix(data = wio_mpas_mfa, 
                      groups = index, 
